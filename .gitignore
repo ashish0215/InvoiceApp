@@ -1,0 +1,28 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+backend/**/*.suo
+
+# Angular
+frontend/invoice-app/node_modules/
+frontend/invoice-app/dist/
+frontend/invoice-app/.angular/
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env
+*.env
+
+# Secrets (NEVER commit)
+backend/**/appsettings.Development.json
+backend/**/appsettings.Local.json
+**/secrets.json
